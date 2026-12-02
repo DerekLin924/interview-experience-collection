@@ -167,6 +167,13 @@
 [字节面经 字节跳动数据开发与数据分析岗面经-04](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=08c1d1956ac443aa86835a8260461a21)
 
 
+### 硬件芯片岗
+
+[字节面经-硬件芯片岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=64416065b9c54654a7f1cf5ed2a787a2)
+
+[字节面经-字节硬件芯片岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=40cd6a47738141d1976dcf75c373d692)
+
+
 ### 运营岗
 
 [字节面经-字节运营岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=6a21b78ddee2443a860272c9205ea7f7)
@@ -184,8 +191,4 @@
 
 ### 其他
 
-[字节面经-硬件芯片岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=64416065b9c54654a7f1cf5ed2a787a2)
-
 [字节面经-游戏客户端岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=d5840b0c182b41808106e6f1779aaa20)
-
-[字节面经-字节硬件芯片岗面经-01](https://www.nowcoder.com/issue/tutorial?zhuanlanId=04ypb2&uuid=40cd6a47738141d1976dcf75c373d692)
